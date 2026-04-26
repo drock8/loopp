@@ -9,8 +9,13 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        bg: "#09090b",
+        surface: "#18181b",
+        border: "#27272a",
+        "text-primary": "#f4f4f5",
+        "text-secondary": "#a1a1aa",
+        accent: "#f97316",
+        "accent-hover": "#fb923c",
       },
     },
   },
